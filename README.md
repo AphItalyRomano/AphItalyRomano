@@ -28,7 +28,7 @@ $\color{#9aade4}\textsf{𝄢 |}$ I'm a huge Romano kinnie and I'm too old to car
 
 $\color{#5751c1}\textsf{𝄢 |}$ **current interests**: Undertale, Deltarune, Hetalia, Omori, Hollow Knight, JJBA, DDLC, Splatoon, Chiikawa, typology...
 
-$\color{#9aade4}\textsf{𝄢 |}$ **My typology**: sp/sx 4w5 469 ESI ISFP EFVL³⁴⁴² [R]/L/uAi
+$\color{#9aade4}\textsf{𝄢 |}$ **My typology**: sp/sx 4w5 469 ESI INFP EFVL³⁴⁴² [R]/L/uaI
 
 $\color{#5751c1}\textsf{𝄢 |}$ If you want to know more about me check my carrd, it's basically a strawpage but I find it easier: https://eeveefox.carrd.co/
 
